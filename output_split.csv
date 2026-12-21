@@ -1,0 +1,11 @@
+payroll_ref,employee,amount,matched,account,debit,credit,note
+P-1001,Alice Johnson,52000.00,yes,Salary Expense,52000.00,0,Salary for Alice Johnson
+P-1001,Alice Johnson,52000.00,yes,Bank/Cash,0,52000.00,Bank payout 2026-12-01 (SALARY P-1001 ALICE JOHNSON)
+P-1002,Bob Smith,48500.50,yes,Salary Expense,48500.50,0,Salary for Bob Smith
+P-1002,Bob Smith,48500.50,yes,Bank/Cash,0,48500.50,Bank payout 2026-12-01 (SALARY P-1002 BOB SMITH)
+P-1003,Carol Lee,61000.00,yes,Salary Expense,61000.00,0,Salary for Carol Lee
+P-1003,Carol Lee,61000.00,yes,Bank/Cash,0,61000.00,Bank payout 2026-12-02 (SALARY P-1003 CAROL LEE)
+P-1004,David Kim,45000.00,no,Salary Expense,45000.00,0,Salary for David Kim
+P-1004,David Kim,45000.00,no,Suspense - Unmatched Payroll,0,45000.00,unmatched
+P-1005,Eva Martinez,55000.00,yes,Salary Expense,55000.00,0,Salary for Eva Martinez
+P-1005,Eva Martinez,55000.00,yes,Bank/Cash,0,55000.00,Bank payout 2026-12-02 (SALARY P-1005 EVA MARTINEZ)

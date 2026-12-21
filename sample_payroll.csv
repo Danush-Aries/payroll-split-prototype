@@ -1,0 +1,6 @@
+employee,bank_account,amount,pay_date,reference
+Alice Johnson,ACC-1001,52000.00,2026-12-01,P-1001
+Bob Smith,ACC-1002,48500.50,2026-12-01,P-1002
+Carol Lee,ACC-1003,61000.00,2026-12-01,P-1003
+David Kim,ACC-1004,45000.00,2026-12-01,P-1004
+Eva Martinez,ACC-1005,55000.00,2026-12-02,P-1005
